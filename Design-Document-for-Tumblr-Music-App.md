@@ -20,6 +20,13 @@ A user opens the app... [complete this thought]
 [Any other frameworks / things we will need? Helpers? Services?]
 ​
 # Weekly Milestone
+1) UI 
+2) learn how to authenticate and get access to the API
+3) get posts
+4) filter posts by audio type
+5) for each audio post get the meaningful data (parson JSON)
+6) learn to play each audio track
+
 ## Week 4 - Usable Build
 [List of tasks needed to be complete before you can start user testing]
 - find for API tumblr music posts

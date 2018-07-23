@@ -17,7 +17,28 @@ A user opens the app... [complete this thought]
 [What controllers will we need? What will they do?]
 ​
 ## Other
-[Any other frameworks / things we will need? Helpers? Services?]
+
+OAuth Consumer Key:
+7uLhMXjYCmqyvzkaWqCXiSZ3RTEIEh9ex8QR3AWAY5RdpGXKcU
+
+Secret Key:  l
+bcXyvi7qj5FX7jRPcPdJ9WrGAeuFDmyncC4EbNzPnsw46TSbU
+
+
+base url:
+
+api.tumblr.com/v2/blog/{blog-identifier}/posts[/type]?api_key={key}&[optional-params=]
+
+api.tumblr.com/v2/blog/ = base
+
+
+replace:
+
+blog-identifier = url of blog
+
+[/type] = what type of posts (audio)
+
+{key} = oAuth Consumer key
 ​
 # Weekly Milestone
 1) UI 

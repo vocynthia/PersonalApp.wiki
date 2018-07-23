@@ -44,9 +44,15 @@ blog-identifier = url of blog
 1) UI 
 2) learn how to authenticate and get access to the API
 3) get posts
+- get the value from the text field
+- add the value to my base url
+- use the url to make a network request 
+- front end making a request to tumblr's API 
 4) filter posts by audio type
 5) for each audio post get the meaningful data (parson JSON)
-6) learn to play each audio track
+- Tumblr will return the audio 
+6) learn to play each audio track and display (tableview)
+
 
 ## Week 4 - Usable Build
 [List of tasks needed to be complete before you can start user testing]

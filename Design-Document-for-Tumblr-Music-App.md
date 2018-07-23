@@ -18,21 +18,21 @@ A user opens the app... [complete this thought]
 ​
 ## Other
 
-OAuth Consumer Key:
+**OAuth Consumer Key:**
 7uLhMXjYCmqyvzkaWqCXiSZ3RTEIEh9ex8QR3AWAY5RdpGXKcU
 
-Secret Key:  l
-bcXyvi7qj5FX7jRPcPdJ9WrGAeuFDmyncC4EbNzPnsw46TSbU
+**Secret Key:**  
+lbcXyvi7qj5FX7jRPcPdJ9WrGAeuFDmyncC4EbNzPnsw46TSbU
 
 
-base url:
+**base url:**
 
 api.tumblr.com/v2/blog/{blog-identifier}/posts[/type]?api_key={key}&[optional-params=]
 
 api.tumblr.com/v2/blog/ = base
 
 
-replace:
+**replace:**
 
 blog-identifier = url of blog
 

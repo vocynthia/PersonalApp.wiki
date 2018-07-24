@@ -12,7 +12,7 @@ A user opens the app... [complete this thought]
 - MUSIC CAN BE PLAYED IN THE BG AND WHEN PHONE IS OFF AND **AUTOMATICALLY MOVE ON TO NEXT SONG AFTER FIRST SONG IS OVER**
 - music player (pause/play/scrubber/ go back and go forward otherwise known as skip function or go back function or restart song function)
 
-##Extra Features
+## Extra Features
 -shuffle 
 -repeat song
 -playlist

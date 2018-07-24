@@ -12,9 +12,6 @@ A user opens the app... [complete this thought]
 - MUSIC CAN BE PLAYED IN THE BG AND WHEN PHONE IS OFF AND **AUTOMATICALLY MOVE ON TO NEXT SONG AFTER FIRST SONG IS OVER**
 - music player (pause/play/scrubber/ go back and go forward otherwise known as skip function or go back function or restart song function)
 
-- will only segue if username is valid. if username is invalid then a label will pop up and say (invalid username!!)
-- if there are no audio posts but username is valid, will be segued to next page but will be shown with (no results)
-
 ## Extra Features
 - shuffle 
 - repeat song
@@ -70,6 +67,8 @@ api.tumblr.com/v2/blog/{blog-identifier}/posts[/type]?api_key={key}&[optional-pa
 - Tumblr will return the audio 
 6) learn to play each audio track and display (tableview)
 
+- will only segue if username is valid. if username is invalid then a label will pop up and say (invalid username!!)
+- if there are no audio posts but username is valid, will be segued to next page but will be shown with (no results)
 
 ## Week 4 - Usable Build
 [List of tasks needed to be complete before you can start user testing]

@@ -67,6 +67,7 @@ api.tumblr.com/v2/blog/{blog-identifier}/posts[/type]?api_key={key}&[optional-pa
 - Tumblr will return the audio 
 6) learn to play each audio track and display (tableview)
 
+uhhh
 - will only segue if username is valid. if username is invalid then a label will pop up and say (invalid username!!)
 - if there are no audio posts but username is valid, will be segued to next page but will be shown with (no results)
 

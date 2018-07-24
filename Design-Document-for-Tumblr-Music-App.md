@@ -54,8 +54,8 @@ api.tumblr.com/v2/blog/{blog-identifier}/posts[/type]?api_key={key}&[optional-pa
 - {key} = oAuth Consumer key
 ​
 # Weekly Milestone
-1) UI 
-2) learn how to authenticate and get access to the API
+1) UI  :+1
+2) learn how to authenticate and get access to the API :+1
 3) get posts
 - get the value from the text field
 - add the value to my base url

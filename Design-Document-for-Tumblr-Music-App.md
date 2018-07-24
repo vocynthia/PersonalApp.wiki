@@ -13,11 +13,11 @@ A user opens the app... [complete this thought]
 - music player (pause/play/scrubber/ go back and go forward otherwise known as skip function or go back function or restart song function)
 
 ## Extra Features
--shuffle 
--repeat song
--playlist
--search function
--volume
+- shuffle 
+- repeat song
+- playlist
+- search function
+- volume
  
 # Technical
 ## Models
@@ -42,16 +42,16 @@ lbcXyvi7qj5FX7jRPcPdJ9WrGAeuFDmyncC4EbNzPnsw46TSbU
 
 api.tumblr.com/v2/blog/{blog-identifier}/posts[/type]?api_key={key}&[optional-params=]
 
-api.tumblr.com/v2/blog/ = base
+- api.tumblr.com/v2/blog/ = base
 
 
 **replace:**
 
-blog-identifier = url of blog
+- blog-identifier = url of blog
 
-[/type] = what type of posts (audio)
+- [/type] = what type of posts (audio)
 
-{key} = oAuth Consumer key
+- {key} = oAuth Consumer key
 ​
 # Weekly Milestone
 1) UI 

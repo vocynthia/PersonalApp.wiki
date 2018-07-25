@@ -8,12 +8,12 @@ A user opens the app... [complete this thought]
 
 ## MVP
 - enter a username from tumblr and the app will only stream audio posts from that blog
-- tag bar is important for people who don't have a music blog but have a music tag or different genres
 - MUSIC CAN BE PLAYED IN THE BG AND WHEN PHONE IS OFF AND **AUTOMATICALLY MOVE ON TO NEXT SONG AFTER FIRST SONG IS OVER**
 - music player (pause/play/scrubber/ go back and go forward otherwise known as skip function or go back function or restart song function)
 
 ## Extra Features
 - shuffle 
+- tag bar is important for people who don't have a music blog but have a music tag or different genres
 - repeat song
 - playlist
 - search function
@@ -62,7 +62,7 @@ api.tumblr.com/v2/blog/{blog-identifier}/posts[/type]?api_key={key}&[optional-pa
 - add the value to my base url
 - use the url to make a network request 
 - front end making a request to tumblr's API 
-4) filter posts by audio type
+4) filter posts by audio type 👍 
 5) for each audio post get the meaningful data (parson JSON)
 - Tumblr will return the audio 
 6) learn to play each audio track and display (tableview)

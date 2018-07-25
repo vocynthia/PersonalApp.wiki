@@ -75,7 +75,7 @@ uhhh
 [List of tasks needed to be complete before you can start user testing]
 - find for API tumblr music posts
 - better design document and make basic UI 
-- tab at bottom that plays and pause music and can skip and randomize
+- workable music player
 - tableview that is infinity scroll
 - look at other music apps for more references 
 ​

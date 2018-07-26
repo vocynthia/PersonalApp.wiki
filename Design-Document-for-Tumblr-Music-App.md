@@ -23,10 +23,11 @@ A user opens the app... [complete this thought]
 # Technical
 ## Models
 [What data are we dealing with? What classes will we create for that data?]
+- tumblr posts
 ​
 ## Views
 [What custom views do we need to create? Include pictures of your prototypes/sketches!]
-​
+​![](https://files.slack.com/files-pri/TACEY3Z4Y-FBWB32HD0/image_from_ios.jpg)
 ## Controllers
 [What controllers will we need? What will they do?]
 ​
@@ -75,13 +76,16 @@ uhhh
 [List of tasks needed to be complete before you can start user testing]
 - find for API tumblr music posts
 - better design document and make basic UI 
-- workable music player
 - tableview that is infinity scroll
 - look at other music apps for more references 
+- make sure i can receive json data by using an example username (mine!!)
+- find how to filter thru the data to return the audio file,artists,title,album art,album
+- put that info in tableview
+- connect username filling into text field etc etc will only segued if correct  etc etc
 ​
 ## Week 5 - Finish Features
 [List of tasks to complete the implementation of features]
-- task 1
+- workable music player
 - task 2
 - task 3
 - [...]

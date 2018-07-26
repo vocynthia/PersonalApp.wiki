@@ -27,7 +27,7 @@ A user opens the app... [complete this thought]
 ​
 ## Views
 [What custom views do we need to create? Include pictures of your prototypes/sketches!]
-​![1](https://files.slack.com/files-pri/TACEY3Z4Y-FBWB32HD0/image_from_ios.jpg)
+![paper prototype](https://files.slack.com/files-pri/TACEY3Z4Y-FBWB32HD0/image_from_ios.jpg)
 ## Controllers
 [What controllers will we need? What will they do?]
 ​

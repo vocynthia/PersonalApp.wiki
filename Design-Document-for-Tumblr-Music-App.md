@@ -63,8 +63,8 @@ api.tumblr.com/v2/blog/{blog-identifier}/posts[/type]?api_key={key}&[optional-pa
 ## tasks
 1) UI  👍 
 2) learn how to authenticate and get access to the API 👍  
-3) get posts
-- get the value from the text field
+3) get posts 👍 
+- get the value from the text field 👍 
 - add the value to my base url 👍 
 - use the url to make a network request 👍 
 - front end making a request to tumblr's API 👍 

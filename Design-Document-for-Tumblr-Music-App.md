@@ -76,8 +76,7 @@ api.tumblr.com/v2/blog/{blog-identifier}/posts[/type]?api_key={key}&[optional-pa
 uhhh
 - if there are no audio posts but username is valid, will be segued to next page but will be shown with (no results)
 * make it so it will still segued regardless if username is correct or not but (no results) pop up
- - OR
-* will only segue if username is valid. if username is invalid then a label will pop up and say (invalid username!!)
+ - OR will only segue if username is valid. if username is invalid then a label will pop up and say (invalid username!!)
 
 ## Week 4 - Usable Build
 [List of tasks needed to be complete before you can start user testing]

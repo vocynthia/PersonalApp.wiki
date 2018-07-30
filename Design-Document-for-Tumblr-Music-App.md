@@ -62,13 +62,13 @@ api.tumblr.com/v2/blog/{blog-identifier}/posts[/type]?api_key={key}&[optional-pa
 - hard to read
 ## tasks
 1) UI  👍 
-2) learn how to authenticate and get access to the API  
+2) learn how to authenticate and get access to the API 👍  
 3) get posts
 - get the value from the text field
-- add the value to my base url
-- use the url to make a network request 
-- front end making a request to tumblr's API 
-4) filter posts by audio type 👍 
+- add the value to my base url 👍 
+- use the url to make a network request 👍 
+- front end making a request to tumblr's API 👍 
+4) filter posts to be type audio👍 
 5) for each audio post get the meaningful data (parson JSON)
 - Tumblr will return the audio 
 6) learn to play each audio track and display (tableview)

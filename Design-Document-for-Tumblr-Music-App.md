@@ -69,9 +69,10 @@ api.tumblr.com/v2/blog/{blog-identifier}/posts[/type]?api_key={key}&[optional-pa
 - use the url to make a network request 👍 
 - front end making a request to tumblr's API 👍 
 4) filter posts to be type audio👍 
-5) for each audio post get the meaningful data (parson JSON)
+5) for each audio post get the meaningful data (parson JSON) 👍 
 - Tumblr will return the audio 
-6) learn to play each audio track and display (tableview)
+6) learn to play each audio track 
+7) display (tableview) 👍 
 
 uhhh
 - if there are no audio posts but username is valid, will be segued to next page but will be shown with (no results)

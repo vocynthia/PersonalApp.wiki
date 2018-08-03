@@ -60,6 +60,8 @@ api.tumblr.com/v2/blog/{blog-identifier}/posts[/type]?api_key={key}&[optional-pa
 ## sugestions
 - main screen is confusing. it looks like a login screen or as if you have to put your own personal username not just anybodys regardless you have a tumblr or not
 - hard to read
+- scrubber looks like a volume maybe remove it
+-label that explains what app does
 ## tasks
 1) UI  👍 
 2) learn how to authenticate and get access to the API 👍  
